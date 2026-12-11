@@ -1,0 +1,9 @@
+[
+  "--install` from a sites folder (dev, test, sandboxes, demos): the app",
+  ".ddev.site. The app's source is",
+  "` sets up webship-js with the step pack @webship-js/headless-ui-steps on such an app: its steps",
+  "`bash cmd-tools-testing.sh",
+  "in",
+  "Node.js runs, and its production build served by Vite's own preview server at https://",
+  "of its own, with `bash cmd-headless-ui-project.sh"
+]
